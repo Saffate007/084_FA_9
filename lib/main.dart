@@ -23,7 +23,10 @@ class LayoutScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Column and Row Layout"),
+        title: const Text(
+          "Column and Row Layout",
+          style: TextStyle(color: Colors.white),
+        ),
         centerTitle: true,
         backgroundColor: const Color.fromARGB(255, 57, 142, 190),
       ),
